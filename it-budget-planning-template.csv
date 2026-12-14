@@ -1,0 +1,14 @@
+item_id,category,item,owner_role,quarter,planned_amount,actual_amount,priority,status,note
+B-001,Software,Sample: antivirus licence renewal,Sample: IT Manager,Q1,1200,1150,High,Purchased,Sample: renewed before expiry — actual slightly under plan.
+B-002,Hardware,Sample: replacement laptops (5),Sample: IT Support,Q1,4500,,High,Approved,Sample: oldest five laptops from the asset list.
+B-003,Network,Sample: internet link annual fee,Sample: Network Admin,Q1,2400,2400,High,Purchased,Sample: fixed annual fee — actual matched plan.
+B-004,Support,Sample: printer maintenance contract,Sample: Admin,Q2,800,950,Medium,Purchased,"Sample: actual over plan — parts were not included in the quote."
+B-005,Security,Sample: backup software renewal,Sample: IT Support,Q2,1500,,High,Approved,Sample: renewal date in Q2 — do not let it lapse.
+B-006,Hardware,Sample: office printer replacement,Sample: Admin,Q2,900,,Medium,Planned,Sample: current printer still working — replace only if it fails.
+B-007,Training,Sample: staff IT security training,Sample: IT Manager,Q3,600,,Medium,Planned,Sample: one session for all staff.
+B-008,Network,Sample: wireless access points (4),Sample: Network Admin,Q3,1600,,Medium,Planned,Sample: coverage gaps on the top floor.
+B-009,Software,Sample: office software licences,Sample: IT Manager,Q3,2000,2100,High,Purchased,Sample: actual over plan — two extra seats were needed.
+B-010,Hardware,Sample: meeting-room projector,Sample: Team Lead,Q4,1100,,Low,Deferred,"Sample: deferred to next year — current projector still usable."
+B-011,Support,Sample: server support contract,Sample: IT Support,Q4,3000,,High,Approved,Sample: renewal in Q4 — get the quote a quarter early.
+B-012,Training,Sample: advanced network course,Sample: Network Admin,Q4,700,,Low,Cancelled,Sample: cancelled — free online material covers the same topics.
+B-013,Security,Sample: contingency for failures,Sample: IT Manager,Q4,1000,,Medium,Planned,Sample: contingency line — only spent with a recorded approval.
